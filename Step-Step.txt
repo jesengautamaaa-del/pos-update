@@ -1,0 +1,8 @@
+Step-Step
+
+composer install 
+npm instal
+php artisan migrate (optional)
+php artisan storage:link
+php artisan serve
+npm run dev
